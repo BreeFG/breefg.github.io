@@ -1,0 +1,191 @@
+/* ── Theme ────────────────────────────────────── */
+:root {
+    --navy: #1a1a2e;
+    --accent: #4a4a8a;
+    --accent-light: #6c6cb8;
+    --page: #f0ece8;
+    --card: #ffffff;
+    --border: #e0dbd5;
+    --text: #2c2c2c;
+    --muted: #5f5f6e;
+}
+
+/* ── Reset & Base ─────────────────────────────── */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--page);
+    color: var(--text);
+    line-height: 1.7;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover,
+a:focus-visible {
+    color: var(--accent-light);
+    text-decoration: underline;
+}
+
+/* ── Header ───────────────────────────────────── */
+header {
+    background: var(--navy);
+    color: var(--page);
+    padding: 40px 40px 32px;
+    text-align: center;
+    letter-spacing: 0.03em;
+    border-bottom: 3px solid var(--accent);
+}
+
+header h1 {
+    margin: 12px 0 4px;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+header p {
+    margin: 0;
+    color: #cfcbe0;
+    font-size: 1.05rem;
+}
+
+header a {
+    color: #ffffff;
+}
+
+/* Round headshot with a subtle ring */
+header img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--accent-light);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+}
+
+/* ── Section ──────────────────────────────────── */
+section {
+    padding: 28px 32px;
+    margin: 20px auto;
+    max-width: 860px;
+    background: var(--card);
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+section p {
+    margin: 0 0 12px;
+}
+
+section ul {
+    padding-left: 20px;
+    margin: 0 0 12px;
+}
+
+section li {
+    margin-bottom: 6px;
+}
+
+/* ── Headings ─────────────────────────────────── */
+h2 {
+    color: var(--navy);
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-top: 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--accent);
+    display: inline-block;
+}
+
+h3 {
+    color: var(--accent);
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 20px 0 6px;
+}
+
+h4 {
+    color: var(--navy);
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0 0 4px;
+}
+
+/* ── Portfolio pieces ─────────────────────────── */
+header .links {
+    margin-top: 10px;
+    font-size: 0.95rem;
+}
+
+.muted {
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+.skills {
+    list-style: none;
+    padding-left: 0;
+}
+
+.project {
+    border-left: 3px solid var(--accent);
+    padding: 4px 0 4px 14px;
+    margin: 0 0 14px;
+}
+
+.project p {
+    margin: 0 0 4px;
+}
+
+.tools {
+    color: var(--muted);
+    font-size: 0.88rem;
+    letter-spacing: 0.02em;
+}
+
+/* ── Footer ───────────────────────────────────── */
+footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.9rem;
+    padding: 24px 16px 40px;
+}
+
+/* ── Phones and small screens ─────────────────── */
+@media (max-width: 600px) {
+    header {
+        padding: 28px 20px 24px;
+    }
+
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    header img {
+        width: 120px;
+        height: 120px;
+    }
+
+    section {
+        margin: 12px;
+        padding: 20px 18px;
+    }
+}
